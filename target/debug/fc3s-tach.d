@@ -1,0 +1,1 @@
+/Users/marcusmoton/Coding/Rust/fc3s-tach/target/debug/fc3s-tach: /Users/marcusmoton/Coding/Rust/fc3s-tach/src/cluster_ui.rs /Users/marcusmoton/Coding/Rust/fc3s-tach/src/main.rs /Users/marcusmoton/Coding/Rust/fc3s-tach/src/telemetry.rs /Users/marcusmoton/Coding/Rust/fc3s-tach/src/theme.rs
